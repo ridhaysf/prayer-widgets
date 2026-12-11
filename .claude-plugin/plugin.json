@@ -1,0 +1,23 @@
+{
+  "name": "prayer-widgets",
+  "version": "1.0.0",
+  "description": "ودجتات الصلاة الغريبة (مجاني): ست ودجتات آيفون لمواقيت الصلاة بتطبيق Scriptable — ظل المنارة، درب الشمس، المسباح، كومة الصلوات، ذكر (قمر الشهر الهجري وتذكير الأذكار والأيام البيض)، ساعة أرقام هندية متكومة. السكل يمشي معك خطوة خطوة بصورة لكل خطوة لين تشوف الودجت على شاشتك، ويشتغل لأي مدينة.",
+  "author": {
+    "name": "ridhaysf",
+    "url": "https://github.com/ridhaysf"
+  },
+  "homepage": "https://github.com/ridhaysf/prayer-widgets",
+  "repository": "https://github.com/ridhaysf/prayer-widgets",
+  "license": "MIT",
+  "keywords": [
+    "arabic",
+    "prayer-times",
+    "iphone",
+    "widget",
+    "scriptable",
+    "islamic"
+  ],
+  "skills": [
+    "./skill/"
+  ]
+}
